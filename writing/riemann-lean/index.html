@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>AI证了黎曼猜想，看点在机制 · Leo</title>
+	<link href="../../assets/css/bootstrap.css" rel="stylesheet">
+	<link href="../../assets/css/jumbotron-narrow.css" rel="stylesheet">
+	<link href="../../assets/css/merriweather.css" rel="stylesheet">
+	<link href="../../assets/css/montserrat.css" rel="stylesheet">
+	<link href="../../assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+	<div class="container">
+		<div class="header">
+			<ul class="nav nav-pills pull-right" style="margin-top:15px;">
+				<li class="active"><a href="../../writing/" title="Writing">Writing</a></li>
+			</ul>
+
+			<h3 class="text-muted" style="margin-left:17px; font-size:20px; line-height:25px; text-transform:none">
+				<a href="../../writing/">Leo</a><br/>
+				<a href="../../writing/">刘洋</a>
+			</h3>
+		</div>
+		<div class="mytext">
+<p style="margin-top:40px"></p>
+<h4>AI证了黎曼猜想，看点在机制</h4>
+<p class="text-muted" style="margin-top:8px;">2026-12-03 · <em>小红书图文</em></p>
+<p>上个月，圈内突然刷屏一条消息：Anthropic的数学家Levent Alpöge联手Claude，用 AI 完成了黎曼猜想的形式化证明。转天Lean和Mathlib社区就出了联合认证，MIT的学者还用几套独立内核重跑了全量代码，确认证的就是标准定义的黎曼猜想。</p>
+<p>很多人刷到第一反应都是，大模型又变强了。但其实AI解数学题早就不是啥新鲜事了，竞赛题、常规定理之前都能搞定，但是这次解决了个顶级难题。</p>
+<p>没接触过数学形式化的朋友，估计会好奇，黎曼猜想到底难在哪？Lean又是个什么东西？</p>
+<p>黎曼猜想1859年提出，核心是研究素数的分布规律，克雷数学研究所悬赏百万美元求解，但是一百多年没人能证出来，算是数学界名气最大、难度最高的未解问题之一了。</p>
+<p>而 Lean是个形式化证明工具，和编程语言差不多。数学家花了好多年，把基础数学定义、已经证明的定理全写成代码，一点点写到标准库Mathlib里。在Lean 里，只要写新证明，只要有一步逻辑跳了、偷改了定义，内核都会报错。</p>
+<p>所以社区能通过检查命题是不是Mathlib里原原本本定义的那个黎曼猜想，再确认 Lean 是否报错，从而确认结果的准确性。</p>
+<p>指望AI解决这种级别的数学难题，基本是空中楼阁，不现实。这次成功的关键，核心是Lean早就把验证内核搭好了。</p>
+<p>大模型天生就是发散的，概率性的，复杂问题能想出千万条路径。所以这次最初公开的版本有1700多万行代码，后来团队压缩到了30万行左右，现在全球数学界还在接着精简，想办法翻译成正常人能读懂的论文。</p>
+<p>模型本来就容易走偏，最后能把题做出来，本质是Lean 提供了可验证的反馈结果，错了就报错重来，直到每一步都过了。</p>
+<p>放到我们平时做AI工程，其实是一模一样的问题。</p>
+<p>碰到复杂、容错率为零的任务，很多人第一反应都是换更强的模型，或者把prompt越写越长，把所有注意事项都堆进去，希望着模型别出错。但这本质上和让AI裸考黎曼猜想没区别，都是在靠概率赌确定性。</p>
+<p>真正能落地的思路，是先搭一套验证机制。数学证明里这套机制是Lean，放到日常开发、Agent工作流里，它可能是harness，是skill，是一段校验脚本，或是流程里的hook。叫法不同、形态各异，但目的是一样的，从模型千万种不确定性里，一步步把结果收缩成确定的输出。</p>
+<p>模型负责在巨大的可能性空间里试错，但能不能交出一个靠谱的确定结果，靠的是能把不确定性收住机制。</p>
+<p style="margin-top:28px"><a href="../">Writing</a></p>
+<p style="margin-top:45px"></p>
+		</div>
+		<div class="footer">
+			<p class="text-muted" style="margin-left:17px; text-transform:none; line-height:19px;">
+				&copy; Leo
+			</p>
+		</div>
+	</div>
+</body>
+</html>
